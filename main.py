@@ -29,4 +29,3 @@ def main() -> None:
             print("Invalid choice. Please enter a number from 1 to 4.")
 if __name__ == "__main__":
     main()
-INTENTIONAL_BUG_TEST = ??
