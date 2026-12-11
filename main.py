@@ -5,7 +5,7 @@ from game_system import (
 )
 def main() -> None:
     while True:
-        print("\n--")
+        print("\n---------------------------")
         print("PISAY MYSTERY ESCAPE ROOM")
         print("--------------------------")
         print("1. View Puzzle Progress")
