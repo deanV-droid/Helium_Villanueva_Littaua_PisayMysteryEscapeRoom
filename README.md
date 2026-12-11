@@ -1,4 +1,4 @@
-# Pisay Mystery Escape Room
+# Pisay Mystery Escape Room - Version B
 
 ## Activity Description
 A text-based Object-Oriented Programming (OOP) escape room game in Python for Computer Science 3 at PSHS-CARC. Players must solve the Cipher Terminal, Logic Console, and Final Security Lock to unlock the laboratory before hitting the three-attempt lockout limit per puzzle.
