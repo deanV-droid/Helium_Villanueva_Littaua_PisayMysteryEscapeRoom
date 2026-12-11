@@ -51,7 +51,7 @@ def view_progress() -> None:
             status = "LOCKED"
         print(f"{index}. {puzzle.puzzle_name}: {status}")
 def view_attempts() -> None:
-    print("\n----- INCORRECT ATTEMPTS -----")
+    print("\n------ INCORRECT ATTEMPTS ------")
     total_attempts = 0
     for puzzle in escape_puzzles:
         attempts = puzzle.get_attempts()
