@@ -5,8 +5,7 @@ class LogicPuzzle(EscapePuzzle):
         super().__init__("Logic Console", "15")
     def display_puzzle(self) -> None:
         print("\n----- LOGIC CONSOLE -----")
-        print("A security code is multiplied by 3,")
-        print("then increased by 12.")
+        print("A security code is multiplied by 3, then increased by 12.")
         print("The result is 57.")
         print("What is the original security code?")
     def check_answer(self, user_answer: str) -> bool:
