@@ -23,7 +23,7 @@ def run_puzzle(puzzle) -> bool:
     user_answer = input("Enter your answer: ")
     is_valid = puzzle.check_answer(user_answer)
     if is_valid:
-        print(f"Correct! {puzzle.puzzle_name} unlocked.")
+        print(f"\nCorrect! {puzzle.puzzle_name} unlocked.")
     attempts = puzzle.get_attempts()
     remaining_attempts = max(0, puzzle.max_attempts - attempts)
     print(f"Incorrect answer for {puzzle.puzzle_name}.")
