@@ -4,7 +4,7 @@ class CodeVault(EscapePuzzle):
     def __init__(self):
         super().__init__("Final Security Lock", "5152")
     def display_puzzle(self) -> None:
-        print("\n----- FINAL SECURITY LOCK -----")
+        print("\n------ FINAL SECURITY LOCK ------")
         print("Combine the following clues to find the security code:")
         print("1. Number of letters in the decoded message from puzzle 1")
         print("2. Original security code from Puzzle 2.")
